@@ -1,0 +1,116 @@
+---
+title: "Kanazawa.Rの紹介"
+subtitle: "Japan.R 2026"
+author: "伊東宏樹"
+date: 2026-12-05
+format:
+  revealjs:
+    theme: [default, custom.scss]
+    slide-number: true
+    embed-resources: true
+editor: visual
+---
+
+## 誰?
+
+- 氏名: 伊東宏樹 (connpass ID: monotropastrum)
+- **Kanazawa.R 運営**
+- 個人事業主（データ解析、執筆・翻訳、研修講師などお引き受けいたします）
+- 出版物: 『[BUGSで学ぶ階層モデリング入門](https://www.kyoritsu-pub.co.jp/book/b10003729.html)』『[生態学のための階層モデリング](https://www.kyoritsu-pub.co.jp/book/b10003301.html)』（以上共訳）など
+
+## 近況
+
+石川県トキモニタリングボランティア
+
+![](images/Toki.jpg)
+
+## Kanazawa.Rの紹介
+
+![](images/Kanazawa.R6.jpeg)
+
+石川県金沢市で開催している地域R勉強会
+
+## これまでの開催実績
+
+- [第1回](https://kanazawar.connpass.com/event/320817/): 2024年6月29日
+- [第2回](https://kanazawar.connpass.com/event/334335/): 2024年11月23日
+- [第3回](https://kanazawar.connpass.com/event/349762/): 2025年5月10日
+  - テーマ: 観光
+- [第4回](https://kanazawar.connpass.com/event/369362/): 2025年11月15日
+  - テーマ: 防災
+- [第5回](https://kanazawar.connpass.com/event/389749/): 2026年5月30日
+- [第6回](): 2026年11月28日
+  - テーマ: 地図
+
+## 開催場所
+
+- 現地開催とオンライン(Zoom)の併用
+  - 現地会場: [株式会社アイ・ツー](https://www.i2-jp.com/)さま
+
+```{r}
+#| label: map
+#| echo: false
+#| output: false
+
+library(leaflet)
+library(mapview)
+
+loc <- c(136.64560833034852, 36.57830260606003)
+i2 <- leaflet() |>
+  addTiles() |>
+  setView(lng = loc[1], lat = loc[2], zoom = 18) |>
+  addMarkers(lng = loc[1], lat = loc[2],
+             label = "株式会社アイ・ツー",
+             labelOptions = labelOptions(permanent = TRUE,
+                                         textsize = "18pt"))
+mapshot(i2, file = "images/map.png")
+```
+
+![](images/map.png)
+
+## Kanazawa.R #5の発表
+
+::: {style="font-size: 90%;"}
+| 発表者 | タイトル |
+|--------------------------|----------------------------------------------|
+| 伊東宏樹 | [Rをつかってみよう 2026年版](https://ito4303.github.io/KanazawaR005/Tutorial.html) |
+| mntf | [選択的推論入門](https://www.trifields.jp/document/introduction-to-selective-inference.html) |
+| 伊東宏樹 | [Quartoで、コピペミスしないプレゼンテーション資料作成](https://ito4303.github.io/KanazawaR005/quarto-presentation.html) |
+| eijinakama | [はじめてのSweave](https://www.nakama.ne.jp/kanazawaR/SWEAVE202605/Sweave202605.pdf) |
+| NONONOexe | [災害救助シミュレーションの地図とRによる分析支援](https://www.docswell.com/s/NONONOexe/Z9NR7X-kanazawar-5) |
+| 伊東宏樹 | [トキ (*Nipponia nippon*) の分布をしらべる](https://ito4303.github.io/KanazawaR005/toki.html) |
+:::
+
+## Kanazawa.R #6の発表
+
+::: {style="font-size: 90%;"}
+| 発表者 | タイトル |
+|--------------------------|----------------------------------------------|
+| mntf | [Rでクマ出没地図を作成しよう](https://ito4303.github.io/KanazawaR006/Kuma_map.html) |
+| 伊東宏樹 | [いろいろなデータを地図にかさねる](https://ito4303.github.io/KanazawaR006/overlap.html) |
+| eijinakama | Rcmdr再考 |
+| kariyach | Quartoで作るreveal.jsスライドのTips |
+| 伊東宏樹 | [ggcubeで3D地図](https://ito4303.github.io/KanazawaR006/ggcube_3d_map.html) |
+:::
+
+## みなさん Kanazawa.R に来てね
+
+::::: columns
+::: {.column width="50%"}
+![](images/IMG_9893.jpeg){fig-alt="[兼六園の写真]" fig-align="center"} ![](images/IMG_3611.jpeg){fig-alt="[金沢城の写真]" fig-align="center"}
+:::
+
+::: {.column width="50%"}
+![](images/PB176279.jpeg){fig-alt="[浅野川の写真]" fig-align="center"} ![](images/IMG_2157.jpeg){fig-alt="[蟹の写真]" fig-align="center"}
+:::
+:::::
+
+## 次回開催
+
+::: {style="margin-top: 1.5em; font-size: 120%;"}
+2027年5月中旬の予定
+:::
+
+::: {style="margin-top: 1em; margin-left: 1em; text-indent: -1em; font-size: 125%;"}
+興味がありましたら、<br /> connpass の [**Kanazawa.R**](https://kanazawar.connpass.com/) グループへ<br />登録を
+:::
