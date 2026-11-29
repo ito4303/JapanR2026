@@ -20,7 +20,7 @@ editor: visual
 
 ## 近況
 
-石川県トキモニタリングボランティア
+石川県トキモニタリングボランティアをやってます
 
 ![](images/Toki.jpg)
 
@@ -32,37 +32,44 @@ editor: visual
 
 ## これまでの開催実績
 
-- [第1回](https://kanazawar.connpass.com/event/320817/): 2024年6月29日
-- [第2回](https://kanazawar.connpass.com/event/334335/): 2024年11月23日
-- [第3回](https://kanazawar.connpass.com/event/349762/): 2025年5月10日
+::::: columns
+::: {.column width="50%"}
+- [第1回](https://kanazawar.connpass.com/event/320817/): 2024-06-29
+- [第2回](https://kanazawar.connpass.com/event/334335/): 2024-11-23
+- [第3回](https://kanazawar.connpass.com/event/349762/): 2025-5-10
   - テーマ: 観光
-- [第4回](https://kanazawar.connpass.com/event/369362/): 2025年11月15日
+- [第4回](https://kanazawar.connpass.com/event/369362/): 2025-11-15
   - テーマ: 防災
-- [第5回](https://kanazawar.connpass.com/event/389749/): 2026年5月30日
-- [第6回](): 2026年11月28日
+:::
+
+::: {.column width="50%"}
+- [第5回](https://kanazawar.connpass.com/event/389749/): 2026-5-30
+- [第6回](): 2026-11-28
   - テーマ: 地図
+:::
+:::::
 
 ## 開催場所
 
-- 現地開催とオンライン(Zoom)の併用
-  - 現地会場: [株式会社アイ・ツー](https://www.i2-jp.com/)さま
+- 現地開催（[株式会社アイ・ツー](https://www.i2-jp.com/)さま）とオンライン(Zoom)の併用
 
 ```{r}
 #| label: map
 #| echo: false
 #| output: false
+#| cache: true
 
 library(leaflet)
 library(mapview)
 
 loc <- c(136.64560833034852, 36.57830260606003)
 i2 <- leaflet() |>
-  addTiles() |>
-  setView(lng = loc[1], lat = loc[2], zoom = 18) |>
+  addTiles(options = tileOptions(maxZoom = 19)) |>
+  setView(lng = 136.6465, lat = 36.578, zoom = 19) |>
   addMarkers(lng = loc[1], lat = loc[2],
              label = "株式会社アイ・ツー",
              labelOptions = labelOptions(permanent = TRUE,
-                                         textsize = "18pt"))
+                                         textsize = "24pt"))
 mapshot(i2, file = "images/map.png")
 ```
 
@@ -72,7 +79,7 @@ mapshot(i2, file = "images/map.png")
 
 ::: {style="font-size: 90%;"}
 | 発表者 | タイトル |
-|--------------------------|----------------------------------------------|
+|---------------------------|---------------------------------------------|
 | 伊東宏樹 | [Rをつかってみよう 2026年版](https://ito4303.github.io/KanazawaR005/Tutorial.html) |
 | mntf | [選択的推論入門](https://www.trifields.jp/document/introduction-to-selective-inference.html) |
 | 伊東宏樹 | [Quartoで、コピペミスしないプレゼンテーション資料作成](https://ito4303.github.io/KanazawaR005/quarto-presentation.html) |
@@ -85,10 +92,11 @@ mapshot(i2, file = "images/map.png")
 
 ::: {style="font-size: 90%;"}
 | 発表者 | タイトル |
-|--------------------------|----------------------------------------------|
-| mntf | [Rでクマ出没地図を作成しよう](https://ito4303.github.io/KanazawaR006/Kuma_map.html) |
+|---------------------------|---------------------------------------------|
+| 伊東宏樹 | [Rでクマ出没地図を作成しよう](https://ito4303.github.io/KanazawaR006/Kuma_map.html) |
 | 伊東宏樹 | [いろいろなデータを地図にかさねる](https://ito4303.github.io/KanazawaR006/overlap.html) |
-| eijinakama | Rcmdr再考 |
+| eijinakama | [Rcmdr再考](https://www.nakama.ne.jp/kanazawaR/RCMDR202611/Rcmdr202611.pdf) |
+| さかい | rstatixとggpubr(+α)で かんたん解析—t検定を例に— |
 | kariyach | Quartoで作るreveal.jsスライドのTips |
 | 伊東宏樹 | [ggcubeで3D地図](https://ito4303.github.io/KanazawaR006/ggcube_3d_map.html) |
 :::
@@ -108,7 +116,7 @@ mapshot(i2, file = "images/map.png")
 ## 次回開催
 
 ::: {style="margin-top: 1.5em; font-size: 120%;"}
-2027年5月中旬の予定
+2027年5月の予定
 :::
 
 ::: {style="margin-top: 1em; margin-left: 1em; text-indent: -1em; font-size: 125%;"}
