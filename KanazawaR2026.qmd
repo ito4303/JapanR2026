@@ -4,10 +4,16 @@ subtitle: "Japan.R 2026"
 author: "伊東宏樹"
 date: 2026-12-05
 format:
-  revealjs:
-    theme: [default, custom.scss]
-    slide-number: true
-    embed-resources: true
+  beamer:
+    pdf-engine: lualatex
+    theme: metropolis
+    include-in-header:
+      - text: |
+          \usepackage{luatexja-fontspec}
+          \setmainfont[Scale=1.0]{TeX Gyre Heros}
+          \setsansfont[Scale=1.0]{TeX Gyre Heros}
+          \setmainjfont{BIZ-UDPGothic}
+          \setsansjfont{BIZ-UDPGothic}
 editor: visual
 ---
 
@@ -26,32 +32,26 @@ editor: visual
 
 ## Kanazawa.Rの紹介
 
-![](images/Kanazawa.R6.jpeg)
+
+![](images/Kanazawa.R6.jpeg){width="85%"}
 
 石川県金沢市で開催している地域R勉強会
 
 ## これまでの開催実績
 
-::::: columns
-::: {.column width="50%"}
 - [第1回](https://kanazawar.connpass.com/event/320817/): 2024-06-29
 - [第2回](https://kanazawar.connpass.com/event/334335/): 2024-11-23
 - [第3回](https://kanazawar.connpass.com/event/349762/): 2025-5-10
   - テーマ: 観光
 - [第4回](https://kanazawar.connpass.com/event/369362/): 2025-11-15
   - テーマ: 防災
-:::
-
-::: {.column width="50%"}
 - [第5回](https://kanazawar.connpass.com/event/389749/): 2026-5-30
 - [第6回](): 2026-11-28
   - テーマ: 地図
-:::
-:::::
 
 ## 開催場所
 
-- 現地開催（[株式会社アイ・ツー](https://www.i2-jp.com/)さま）とオンライン(Zoom)の併用
+現地開催（[株式会社アイ・ツー](https://www.i2-jp.com/)さま）とオンライン(Zoom)の併用
 
 ```{r}
 #| label: map
@@ -73,7 +73,7 @@ i2 <- leaflet() |>
 mapshot(i2, file = "images/map.png")
 ```
 
-![](images/map.png)
+![](images/map.png){width="80%"}
 
 ## Kanazawa.R #5の発表
 
@@ -115,10 +115,6 @@ mapshot(i2, file = "images/map.png")
 
 ## 次回開催
 
-::: {style="margin-top: 1.5em; font-size: 120%;"}
-2027年5月の予定
-:::
+次回: 2027年5月の予定
 
-::: {style="margin-top: 1em; margin-left: 1em; text-indent: -1em; font-size: 125%;"}
-興味がありましたら、<br /> connpass の [**Kanazawa.R**](https://kanazawar.connpass.com/) グループへ<br />登録を
-:::
+\Large 興味がありましたら、connpass の [**Kanazawa.R**](https://kanazawar.connpass.com/) グループへ登録を
