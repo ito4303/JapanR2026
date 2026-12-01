@@ -49,32 +49,6 @@ editor: visual
 - [第6回](): 2026-11-28
   - テーマ: 地図
 
-## 開催場所
-
-現地開催（[株式会社アイ・ツー](https://www.i2-jp.com/)さま）とオンライン(Zoom)の併用
-
-```{r}
-#| label: map
-#| echo: false
-#| output: false
-#| cache: true
-
-library(leaflet)
-library(mapview)
-
-loc <- c(136.64560833034852, 36.57830260606003)
-i2 <- leaflet() |>
-  addTiles(options = tileOptions(maxZoom = 19)) |>
-  setView(lng = 136.6465, lat = 36.578, zoom = 19) |>
-  addMarkers(lng = loc[1], lat = loc[2],
-             label = "株式会社アイ・ツー",
-             labelOptions = labelOptions(permanent = TRUE,
-                                         textsize = "24pt"))
-mapshot(i2, file = "images/map.png")
-```
-
-![](images/map.png){width="80%"}
-
 ## Kanazawa.R #5の発表
 
 ::: {style="font-size: 90%;"}
@@ -101,15 +75,41 @@ mapshot(i2, file = "images/map.png")
 | 伊東宏樹 | [ggcubeで3D地図](https://ito4303.github.io/KanazawaR006/ggcube_3d_map.html) |
 :::
 
+## 開催場所
+
+現地開催（[株式会社アイ・ツー](https://www.i2-jp.com/)さま）とオンライン(Zoom)の併用
+
+```{r}
+#| label: map
+#| echo: false
+#| output: false
+#| cache: true
+
+library(leaflet)
+library(mapview)
+
+loc <- c(136.64560833034852, 36.57830260606003)
+i2 <- leaflet() |>
+  addTiles(options = tileOptions(maxZoom = 19)) |>
+  setView(lng = 136.6465, lat = 36.578, zoom = 19) |>
+  addMarkers(lng = loc[1], lat = loc[2],
+             label = "株式会社アイ・ツー",
+             labelOptions = labelOptions(permanent = TRUE,
+                                         textsize = "24pt"))
+mapshot(i2, file = "images/map.png")
+```
+
+![](images/map.png){width="80%"}
+
 ## みなさん Kanazawa.R に来てね
 
 ::::: columns
 ::: {.column width="50%"}
-![](images/IMG_9893.jpeg){fig-alt="[兼六園の写真]" fig-align="center"} ![](images/IMG_3611.jpeg){fig-alt="[金沢城の写真]" fig-align="center"}
+![](images/IMG_9893.jpeg){fig-alt="[兼六園の写真]" fig-align="right"} ![](images/IMG_3611.jpeg){fig-alt="[金沢城の写真]" fig-align="right"}
 :::
 
 ::: {.column width="50%"}
-![](images/PB176279.jpeg){fig-alt="[浅野川の写真]" fig-align="center"} ![](images/IMG_2157.jpeg){fig-alt="[蟹の写真]" fig-align="center"}
+![](images/PB176279.jpeg){fig-alt="[浅野川の写真]" fig-align="left"} ![](images/IMG_2157.jpeg){fig-alt="[蟹の写真]" fig-align="left"}
 :::
 :::::
 
