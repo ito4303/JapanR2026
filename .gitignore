@@ -60,3 +60,4 @@ images/
 # output files
 *_files/
 *.html
+*.pdf
