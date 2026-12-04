@@ -22,6 +22,7 @@ editor: visual
 - 氏名: 伊東宏樹 (connpass ID: monotropastrum)
 - **Kanazawa.R 運営**
 - 個人事業主（データ解析、執筆・翻訳、研修講師などお引き受けいたします）
+- 専門は生態学
 - 出版物: 『[BUGSで学ぶ階層モデリング入門](https://www.kyoritsu-pub.co.jp/book/b10003729.html)』『[生態学のための階層モデリング](https://www.kyoritsu-pub.co.jp/book/b10003301.html)』（以上共訳）など
 
 ## 近況
@@ -31,7 +32,6 @@ editor: visual
 ![](images/Toki.jpg)
 
 ## Kanazawa.Rの紹介
-
 
 ![](images/Kanazawa.R6.jpeg){width="85%"}
 
@@ -70,8 +70,8 @@ editor: visual
 | 伊東宏樹 | [Rでクマ出没地図を作成しよう](https://ito4303.github.io/KanazawaR006/Kuma_map.html) |
 | 伊東宏樹 | [いろいろなデータを地図にかさねる](https://ito4303.github.io/KanazawaR006/overlap.html) |
 | eijinakama | [Rcmdr再考](https://www.nakama.ne.jp/kanazawaR/RCMDR202611/Rcmdr202611.pdf) |
-| さかい | rstatixとggpubr(+α)で かんたん解析—t検定を例に— |
-| kariyach | Quartoで作るreveal.jsスライドのTips |
+| さかい | [rstatixとggpubr(+α)で かんたん解析—t検定を例に—](https://ito4303.github.io/KanazawaR006/statix+ggpubr.Rmd) |
+| kariyach | [Quartoで作るreveal.jsスライドのTips](https://kariyach.github.io/talks/KanazawaR/KanazawaR_6.html) |
 | 伊東宏樹 | [ggcubeで3D地図](https://ito4303.github.io/KanazawaR006/ggcube_3d_map.html) |
 :::
 
