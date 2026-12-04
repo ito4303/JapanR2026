@@ -118,3 +118,14 @@ mapshot(i2, file = "images/map.png")
 次回: 2027年5月の予定
 
 \Large 興味がありましたら、connpass の [**Kanazawa.R**](https://kanazawar.connpass.com/) グループへ登録を
+
+```{r}
+#| label: qrcode
+#| out-width: 25%
+
+library(qrcode)
+
+url <- "https://kanazawar.connpass.com/"
+qr <- qr_code(url)
+plot(qr)
+```
